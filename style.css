@@ -1,0 +1,59 @@
+body {
+    background: #2b2b2b;
+    color: white;
+    margin: 0;
+
+}
+
+nav {
+    background-color: #1f1f1f;
+    padding: 15px 0;
+}
+
+nav .navbar-brand {
+    color: #5ad3ff !important;
+    font-weight: bold;
+}
+
+nav .nav-link {
+    color: #ddd !important;
+    margin-left: 20px;
+}
+
+nav .nav-link:hover {
+    color: #5ad3ff !important;
+}
+
+.hero {
+    background: url('images/bg.jpg') center/cover no-repeat;
+    height: 750px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.btn-custom {
+    margin-top: 20px;
+    background-color: #21c1d6;
+    border: none;
+    padding: 10px 25px;
+    color: white;
+    font-size: 16px;
+}
+
+.btn-custom:hover {
+    background-color: #1ca5b7;
+}
